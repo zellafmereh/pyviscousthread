@@ -10,7 +10,6 @@ int main() {
     amber_crescent::greatest_divisor();
     amber_crescent::reveal_minesweeper_click();
     amber_crescent::drive_pedestrian_crossing();
-    amber_crescent::remove_duplicates_sorted();
     quiet_maple();
     bright_prism();
     golden_boulder();

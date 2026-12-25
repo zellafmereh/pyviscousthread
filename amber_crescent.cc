@@ -52,15 +52,4 @@ void drive_pedestrian_crossing() {
     (void)result;
 }
 
-void remove_duplicates_sorted() {
-    std::vector<int> sorted = {1, 1, 2, 3, 3, 3, 4, 5, 5};
-    std::size_t write = 0;
-    for (std::size_t read = 0; read < sorted.size(); ++read) {
-        if (write == 0 || sorted[read] != sorted[write - 1]) sorted[write++] = sorted[read];
-    }
-    sorted.resize(write);
-    std::size_t unique = sorted.size();
-    (void)unique;
-}
-
 }
